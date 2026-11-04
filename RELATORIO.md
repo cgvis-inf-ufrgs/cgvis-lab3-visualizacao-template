@@ -2,7 +2,7 @@
 
 > [!CAUTION]
 >
-> - Você <ins>**não pode utilizar ferramentas de IA para escrever este relatório**</ins>.
+> - Você <ins>**não**</ins> **pode utilizar ferramentas de IA para escrever este relatório**.
 
 ## Identificação
 

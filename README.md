@@ -6,7 +6,7 @@
 2) Preencha o [RELATORIO.md](RELATORIO.md)
 3) Verifique se você fez tudo necessário olhando o [CHECKLIST.md](CHECKLIST.md)
 
-### Prazo para entrega: 17-junho-2026
+### Prazo para entrega: 02-dezembro-2026
 
 ## **REGRAS IMPORTANTES**
 
